@@ -42,7 +42,6 @@ repositories {
 
 
 dependencies {
-    implementation 'com.tom-roush:pdfbox-android:2.0.27.0'
     implementation 'com.facebook.react:react-native:+'
 
     implementation('com.tom-roush:pdfbox-android:2.0.27.0') {
@@ -50,7 +49,7 @@ dependencies {
         exclude group: 'org.bouncycastle', module: 'bcprov-ext-jdk15on'
         exclude group: 'org.bouncycastle'
     }
-    implementation "org.bouncycastle:bcprov-jdk15on:1.70"
+    
 }
 
 configurations.all {
